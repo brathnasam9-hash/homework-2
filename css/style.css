@@ -1,0 +1,55 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    background: #f9fafc;
+}
+
+body {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: auto auto 1fr auto;
+    gap: 16px;
+    min-height: 100vh;
+    margin: 0;
+    padding: 16px;
+}
+
+header,
+nav,
+footer {
+    grid-column: 1 / -1;
+}
+
+header,
+nav,
+main,
+article,
+section,
+aside,
+footer {
+    font-weight: 700;
+    font-size: 26px;
+    letter-spacing: 0.2px;
+}
+#registerForm > div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+#registerForm label {
+  width: 110px; 
+  font-size: 18px;   
+  font-weight: 500px;
+}
+
+#registerForm input {
+  font-size: 16px;  
+}
+
+#registerForm {
+  grid-column: 1 / -1;
+}

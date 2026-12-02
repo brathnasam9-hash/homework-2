@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Document</title>
+        <link rel="stylesheet" href="css/style.css" />
+    </head>
+    <body>
+       <h2>Student Register Form</h2>
+    <form id="registerForm">
+      <div>
+        <label for="firstName">First Name:</label>
+        <input
+          type="text"
+          id="firstName"
+          name="firstName"
+          minlength="4"
+          maxlength="10"
+          placeholder="4 - 10 characters"
+          required
+        />
+      </div>
+        <div>
+            <label for="lastName">Last Name:</label>
+            <input
+            type="text"
+            id="lastName"
+            name="lastName"
+            minlength="4"
+            maxlength="10"
+            placeholder="4 - 10 characters"
+            required
+            />
+        </div>
+        <div>
+            <label for="FullName">Full Name:</label>
+            <input
+            type="text"
+            id="FullName"
+            name="FullName"
+            placeholder="Enter your full name"
+            required
+            />
+        </div><div>
+  <label>Gender</label>
+  <label for="male">
+    <input type="radio" id="male" name="gender" value="male" required />
+    Male
+  </label>
+  <label for="female">
+    <input type="radio" id="female" name="gender" value="female" required />
+    Female
+  </label>
+</div>
+        <div>
+            <label for="email">Email:</label>
+            <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="example@email.com"
+            required
+            />
+        </div>
+        <div>
+  <label>Subjects</label>
+  <label for="math">
+    <input type="checkbox" id="math" name="subjects" value="Math" />
+    Math
+  </label>
+  <label for="khmer">
+    <input type="checkbox" id="khmer" name="subjects" value="Khmer" />
+    Khmer
+  </label>
+  <label for="english">
+    <input type="checkbox" id="english" name="subjects" value="English" />
+    English
+  </label>
+  <label for="science">
+    <input type="checkbox" id="science" name="subjects" value="Science" />
+    Science
+  </label>
+</div>
+</html>
+    </form>
+    </body>
+</html>
